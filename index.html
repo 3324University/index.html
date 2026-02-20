@@ -1,0 +1,351 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Precision Aesthetics Studio | Botulinum Toxin Injections</title>
+  <meta name="description" content="Specialist botulinum toxin injections focused on natural-looking results. Consultation-led treatment, safety-first protocols, and personalized plans." />
+  <style>
+    :root{
+      --bg:#0b0f14;
+      --card:#111824;
+      --text:#eaf0f7;
+      --muted:#b7c3d4;
+      --accent:#78d6c6;
+      --line:rgba(255,255,255,.12);
+      --shadow: 0 10px 30px rgba(0,0,0,.35);
+      --radius:18px;
+      --max:1100px;
+    }
+    *{box-sizing:border-box}
+    body{
+      margin:0;
+      font-family: ui-sans-serif, system-ui, -apple-system, Segoe UI, Roboto, Arial, "Apple Color Emoji","Segoe UI Emoji";
+      color:var(--text);
+      background: radial-gradient(1200px 600px at 15% 0%, rgba(120,214,198,.18), transparent 60%),
+                  radial-gradient(900px 500px at 85% 20%, rgba(120,214,198,.10), transparent 55%),
+                  var(--bg);
+      line-height:1.55;
+    }
+    a{color:inherit}
+    .wrap{max-width:var(--max); margin:0 auto; padding:28px 20px 80px}
+    header{
+      position:sticky; top:0; backdrop-filter: blur(10px);
+      background: rgba(11,15,20,.7);
+      border-bottom:1px solid var(--line);
+      z-index:10;
+    }
+    .nav{
+      max-width:var(--max); margin:0 auto; padding:16px 20px;
+      display:flex; align-items:center; justify-content:space-between; gap:16px;
+    }
+    .brand{display:flex; flex-direction:column; gap:2px}
+    .brand strong{letter-spacing:.4px}
+    .brand span{color:var(--muted); font-size:13px}
+    .links{display:flex; gap:14px; flex-wrap:wrap}
+    .links a{font-size:14px; text-decoration:none; color:var(--muted)}
+    .links a:hover{color:var(--text)}
+    .btn{
+      background: linear-gradient(135deg, rgba(120,214,198,1), rgba(120,214,198,.72));
+      color:#06201b; font-weight:700;
+      padding:10px 14px; border-radius:999px; text-decoration:none;
+      box-shadow: 0 10px 25px rgba(120,214,198,.22);
+      display:inline-block;
+    }
+    .btn:hover{filter:brightness(1.05)}
+    .hero{
+      padding:48px 0 22px;
+      display:grid; grid-template-columns: 1.3fr .9fr;
+      gap:26px; align-items:stretch;
+    }
+    @media (max-width: 900px){ .hero{grid-template-columns:1fr} }
+    .card{
+      background: rgba(17,24,36,.82);
+      border:1px solid var(--line);
+      border-radius:var(--radius);
+      box-shadow:var(--shadow);
+      padding:22px;
+    }
+    h1{font-size:42px; line-height:1.1; margin:0 0 12px}
+    @media (max-width: 520px){ h1{font-size:34px} }
+    .sub{color:var(--muted); font-size:17px; margin:0 0 18px}
+    .pillrow{display:flex; flex-wrap:wrap; gap:10px; margin:14px 0 18px}
+    .pill{
+      border:1px solid var(--line);
+      padding:8px 10px; border-radius:999px;
+      color:var(--muted); font-size:13px;
+      background: rgba(255,255,255,.04);
+    }
+    .ctaRow{display:flex; gap:12px; flex-wrap:wrap; align-items:center; margin-top:14px}
+    .ghost{
+      border:1px solid var(--line);
+      padding:10px 14px; border-radius:999px; text-decoration:none;
+      color:var(--text);
+      background: rgba(255,255,255,.03);
+    }
+    .ghost:hover{background: rgba(255,255,255,.06)}
+    .grid3{display:grid; grid-template-columns:repeat(3,1fr); gap:16px}
+    @media (max-width: 900px){ .grid3{grid-template-columns:1fr} }
+    h2{margin:0 0 10px; font-size:26px}
+    h3{margin:0 0 6px; font-size:18px}
+    p{margin:0 0 10px}
+    .muted{color:var(--muted)}
+    .section{margin-top:18px}
+    .list{margin:10px 0 0; padding-left:18px; color:var(--muted)}
+    .list li{margin:6px 0}
+    .notice{
+      border-left:4px solid var(--accent);
+      padding:12px 14px;
+      background: rgba(120,214,198,.08);
+      border-radius:12px;
+      color:var(--muted);
+      margin-top:12px;
+    }
+    footer{
+      margin-top:26px;
+      color:var(--muted);
+      border-top:1px solid var(--line);
+      padding-top:18px;
+      display:flex; justify-content:space-between; gap:12px; flex-wrap:wrap;
+      font-size:13px;
+    }
+    .small{font-size:13px}
+    .twoCol{display:grid; grid-template-columns:1fr 1fr; gap:16px}
+    @media (max-width: 900px){ .twoCol{grid-template-columns:1fr} }
+    .field{
+      display:flex; flex-direction:column; gap:6px; margin-top:10px;
+    }
+    input, textarea{
+      padding:12px 12px; border-radius:12px;
+      background: rgba(255,255,255,.04);
+      border:1px solid var(--line);
+      color:var(--text);
+      font-size:14px;
+    }
+    textarea{min-height:110px; resize:vertical}
+    .fineprint{font-size:12px; color:rgba(183,195,212,.85); margin-top:10px}
+  </style>
+</head>
+
+<body>
+<header>
+  <div class="nav">
+    <div class="brand">
+      <strong>Precision Aesthetics Studio</strong>
+      <span>Botulinum toxin injections • natural-looking results</span>
+    </div>
+    <div class="links">
+      <a href="#services">Services</a>
+      <a href="#approach">Approach</a>
+      <a href="#faq">FAQ</a>
+      <a href="#contact">Contact</a>
+      <a class="btn" href="#contact">Book a Consultation</a>
+    </div>
+  </div>
+</header>
+
+<main class="wrap">
+
+  <section class="hero">
+    <div class="card">
+      <h1>Subtle, confident results—done with precision.</h1>
+      <p class="sub">
+        I specialize in botulinum toxin injections with a consultation-led, safety-first approach.
+        Every plan is personalized to your anatomy, goals, and comfort level.
+      </p>
+
+      <div class="pillrow">
+        <div class="pill">Specialist injector</div>
+        <div class="pill">Natural movement prioritized</div>
+        <div class="pill">Conservative dosing options</div>
+        <div class="pill">Evidence-based technique</div>
+      </div>
+
+      <div class="ctaRow">
+        <a class="btn" href="#contact">Request an Appointment</a>
+        <a class="ghost" href="#services">Explore Services</a>
+      </div>
+
+      <div class="notice small">
+        Treatments are provided to appropriate candidates after an in-person assessment.
+        Results vary by individual.
+      </div>
+    </div>
+
+    <div class="card">
+      <h2>Common treatment areas</h2>
+      <p class="muted">We’ll review facial dynamics and create a plan based on your goals.</p>
+      <ul class="list">
+        <li>Glabella (11s)</li>
+        <li>Forehead lines</li>
+        <li>Crow’s feet</li>
+        <li>Bunny lines</li>
+        <li>Lip flip / perioral lines (as appropriate)</li>
+        <li>Masseter slimming / TMJ support (candidate-dependent)</li>
+        <li>Neck bands (platysmal)</li>
+        <li>Underarm sweating (hyperhidrosis) consults</li>
+      </ul>
+      <div class="notice small">
+        Note: Treatment options vary by jurisdiction, licensing scope, and medical appropriateness.
+      </div>
+    </div>
+  </section>
+
+  <section id="services" class="section">
+    <div class="card">
+      <h2>Services</h2>
+      <div class="grid3">
+        <div class="card">
+          <h3>Botulinum toxin injections</h3>
+          <p class="muted">
+            Customized placement and dosing to soften lines while preserving natural expression.
+          </p>
+          <ul class="list">
+            <li>First-time consults</li>
+            <li>Maintenance visits</li>
+            <li>“Baby Botox” conservative approach</li>
+          </ul>
+        </div>
+        <div class="card">
+          <h3>Functional concerns (candidate-dependent)</h3>
+          <p class="muted">
+            Consultation for concerns like jaw tension or excessive sweating where appropriate.
+          </p>
+          <ul class="list">
+            <li>Masseter evaluation</li>
+            <li>Hyperhidrosis consult</li>
+            <li>Neck tightness assessment</li>
+          </ul>
+        </div>
+        <div class="card">
+          <h3>Treatment planning</h3>
+          <p class="muted">
+            A clear plan, realistic expectations, and follow-up guidance.
+          </p>
+          <ul class="list">
+            <li>Facial mapping & goals review</li>
+            <li>Risk/benefit discussion</li>
+            <li>Aftercare instructions</li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="notice">
+        <strong>Important safety note:</strong> Botulinum toxin is a prescription medical treatment.
+        You’ll receive a full assessment and informed consent review before any procedure.
+      </div>
+    </div>
+  </section>
+
+  <section id="approach" class="section">
+    <div class="card twoCol">
+      <div>
+        <h2>My approach</h2>
+        <p class="muted">
+          I focus on balanced outcomes—softening targeted lines while keeping your face expressive.
+          Your plan is built around anatomy, not trends.
+        </p>
+        <ul class="list">
+          <li>Conservative starting options for new patients</li>
+          <li>Technique designed to reduce “frozen” appearance</li>
+          <li>Clear timelines, follow-up, and adjustment discussions</li>
+        </ul>
+      </div>
+      <div>
+        <h2>What to expect</h2>
+        <ul class="list">
+          <li>Consultation + medical history review</li>
+          <li>Treatment plan and consent</li>
+          <li>Procedure typically completed in minutes</li>
+          <li>Initial effects often noticed within days; full effect commonly ~2 weeks</li>
+          <li>Longevity varies by individual</li>
+        </ul>
+        <p class="fineprint">
+          This information is general and not medical advice. Your plan and timeline may differ based on evaluation.
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <section id="faq" class="section">
+    <div class="card">
+      <h2>FAQ</h2>
+      <div class="twoCol">
+        <div class="card">
+          <h3>Will I look “frozen”?</h3>
+          <p class="muted">
+            Not if that’s not your goal. I prioritize natural movement and can start conservatively.
+          </p>
+        </div>
+        <div class="card">
+          <h3>How long does it last?</h3>
+          <p class="muted">
+            Duration varies. Many people maintain results with periodic follow-ups, depending on goals and response.
+          </p>
+        </div>
+        <div class="card">
+          <h3>Is there downtime?</h3>
+          <p class="muted">
+            Many return to normal activity the same day. You’ll receive tailored aftercare guidance.
+          </p>
+        </div>
+        <div class="card">
+          <h3>Are there risks?</h3>
+          <p class="muted">
+            All medical procedures carry risk. We’ll review potential side effects and whether you’re a good candidate.
+          </p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="contact" class="section">
+    <div class="card">
+      <h2>Contact & booking</h2>
+      <p class="muted">
+        Use the form below to request an appointment. You can also call/text or email.
+      </p>
+
+      <!-- Replace action with your form handler (e.g., Formspree) or embed your booking link -->
+      <form action="#" method="post">
+        <div class="twoCol">
+          <div class="field">
+            <label class="small" for="name">Name</label>
+            <input id="name" name="name" placeholder="Your name" />
+          </div>
+          <div class="field">
+            <label class="small" for="contactinfo">Email or phone</label>
+            <input id="contactinfo" name="contactinfo" placeholder="name@email.com or (555) 555-5555" />
+          </div>
+        </div>
+        <div class="field">
+          <label class="small" for="message">What would you like to work on?</label>
+          <textarea id="message" name="message" placeholder="Example: forehead lines, crow’s feet, jaw tension consult…"></textarea>
+        </div>
+        <div class="ctaRow">
+          <button class="btn" type="submit">Send Request</button>
+          <a class="ghost" href="#">Or book online</a>
+        </div>
+        <p class="fineprint">
+          If this is a medical emergency, call your local emergency number immediately. This form does not provide urgent medical advice.
+        </p>
+      </form>
+
+      <div class="notice small">
+        <strong>Business details:</strong> Add your city, address, hours, licensing credentials, and preferred contact method here.
+      </div>
+    </div>
+  </section>
+
+  <footer>
+    <div>© <span id="y"></span> Precision Aesthetics Studio. All rights reserved.</div>
+    <div>Privacy • Terms • Accessibility</div>
+  </footer>
+
+</main>
+
+<script>
+  document.getElementById("y").textContent = new Date().getFullYear();
+</script>
+</body>
+</html>
